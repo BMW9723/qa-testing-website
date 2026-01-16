@@ -1,0 +1,61 @@
+.domains {
+  padding: 80px 40px;
+  background: #f1f5f9;
+  text-align: center;
+}
+
+.domains h2 {
+  font-size: 32px;
+  margin-bottom: 50px;
+  color: #020617;
+}
+
+/* MATRIX GRID */
+.domain-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* CARD */
+.domain-card {
+  background: white;
+  border-radius: 12px;
+  padding: 30px 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.domain-card:hover {
+  transform: translateY(-6px);
+}
+
+/* ICON */
+.domain-icon {
+  font-size: 42px;
+  color: #0ea5e9;
+  margin-bottom: 15px;
+}
+
+/* TEXT */
+.domain-card p {
+  font-size: 15px;
+  font-weight: 500;
+  color: #020617;
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .domain-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .domain-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
